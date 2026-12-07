@@ -1,0 +1,19 @@
+{
+	"name": "wallet",
+	"module": "server.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "bun run --hot src/server.ts",
+		"typecheck": "bun check"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^7.0.2"
+	},
+	"dependencies": {
+		"hono": "^4.13.23"
+	}
+}
