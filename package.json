@@ -8,12 +8,22 @@
 		"typecheck": "bun check"
 	},
 	"devDependencies": {
-		"@types/bun": "latest"
+		"@types/bcryptjs": "^2.4.6",
+		"@types/bun": "latest",
+		"@types/dotenv": "^6.1.1",
+		"drizzle-kit": "^1.0.0-rc.5-ab785fc",
+		"tsx": "^4.23.15"
 	},
 	"peerDependencies": {
 		"typescript": "^7.0.2"
 	},
 	"dependencies": {
-		"hono": "^4.13.23"
+		"@hono/zod-validator": "^0.9.1",
+		"@neondatabase/serverless": "^1.2.2",
+		"bcryptjs": "^3.0.3",
+		"dotenv": "^18.0.10",
+		"drizzle-orm": "^1.0.0-rc.5-ab785fc",
+		"hono": "^4.13.24",
+		"zod": "^4.6.7"
 	}
 }

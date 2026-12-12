@@ -11,8 +11,10 @@
 		"strict": true,
 		"noUncheckedIndexedAccess": true,
 		"skipLibCheck": true,
+		"baseUrl": ".",
 		"paths": {
-			"@/*": ["./*"]
+			"@/*": ["src/*"]
 		}
-	}
+	},
+	"include": ["src/**/*"]
 }
