@@ -1,5 +1,5 @@
 import { Hono } from "hono";
-import { validator } from "@/middleware/validate.middleware";
+import { validator } from "../../middleware/validate.middleware";
 import { authController } from "./auth.controller";
 import { authValidator } from "./auth.validator";
 

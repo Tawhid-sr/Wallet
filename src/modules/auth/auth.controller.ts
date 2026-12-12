@@ -1,7 +1,7 @@
 import type { Context } from "hono";
 import { setCookie } from "hono/cookie";
-import { sendResponse } from "@/utils/response";
-import { HTTP } from "@/utils/ststus-code";
+import { sendResponse } from "../../utils/response";
+import { HTTP } from "../../utils/ststus-code";
 import { authService } from "./auth.service";
 import type { LoginRequest, SignupRequest } from "./auth.validator";
 

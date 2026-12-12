@@ -1,11 +1,11 @@
 import bcrypt from "bcryptjs";
 import { eq } from "drizzle-orm";
 import { sign } from "hono/jwt";
-import { db } from "@/db";
-import { user_table } from "@/db/schemas/user.table";
-import { env } from "@/env";
-import { AppError } from "@/utils/errors";
-import { HTTP } from "@/utils/ststus-code";
+import { db } from "../../db";
+import { user_table } from "../../db/schemas/user.table";
+import { env } from "../../env";
+import { AppError } from "../../utils/errors";
+import { HTTP } from "../../utils/ststus-code";
 import type { LoginRequest, SignupRequest } from "./auth.validator";
 
 const signup = async (payload: SignupRequest) => {

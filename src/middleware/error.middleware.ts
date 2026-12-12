@@ -2,8 +2,8 @@ import type { ErrorHandler } from "hono";
 import { HTTPException } from "hono/http-exception";
 import type { ContentfulStatusCode } from "hono/utils/http-status";
 import { ZodError } from "zod";
-import { AppError } from "@/utils/errors";
-import { HTTP } from "@/utils/ststus-code";
+import { AppError } from "../utils/errors";
+import { HTTP } from "../utils/ststus-code";
 
 export const errorHandler: ErrorHandler = (err, c) => {
 	if (err instanceof ZodError) {

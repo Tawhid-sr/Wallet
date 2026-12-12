@@ -1,9 +1,9 @@
 import { getCookie } from "hono/cookie";
 import { createMiddleware } from "hono/factory";
 import { verify } from "hono/jwt";
-import { env } from "@/env";
-import { AppError } from "@/utils/errors";
-import { HTTP } from "@/utils/ststus-code";
+import { env } from "../env";
+import { AppError } from "../utils/errors";
+import { HTTP } from "../utils/ststus-code";
 
 type AuthPayload = {
 	id: string;
