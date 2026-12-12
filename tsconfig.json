@@ -4,16 +4,15 @@
 		"outDir": "./dist",
 		"module": "esnext",
 		"target": "esnext",
-		"types": ["node"],
+		"types": ["bun"],
 		"moduleResolution": "bundler",
 		"esModuleInterop": true,
 		"sourceMap": true,
 		"strict": true,
 		"noUncheckedIndexedAccess": true,
 		"skipLibCheck": true,
-		"baseUrl": ".",
 		"paths": {
-			"@/*": ["src/*"]
+			"@/*": ["./src/*"]
 		}
 	},
 	"include": ["src/**/*"]

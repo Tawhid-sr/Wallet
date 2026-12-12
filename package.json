@@ -4,8 +4,8 @@
 	"type": "module",
 	"private": true,
 	"scripts": {
-		"dev": "bun run --hot src/server.ts",
-		"typecheck": "bun check"
+		"dev": "bun --bun run --hot src/server.ts",
+		"typecheck": "bun --bun check"
 	},
 	"devDependencies": {
 		"@types/bcryptjs": "^2.4.6",
